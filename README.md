@@ -11,8 +11,6 @@ Lecteur MP3 et OGG pour console 3DS, pensé pour les modèles Old 3DS. Il lit le
 
 Salut c'est Shield, juste pour dire que je ne suis pas ingénieur du son, mais je m'entraîne via un logiciel que j'ai conçu avec codex qui tourne directement en HTLM, j'étudie comment faire des profils de reverbe ect, pour l'instant je ne sais en faire que 3, petite salle, studio et concert live.
 
-j'ai aussi remarqué que j'ai un problème de perfs concernant le reverbe, j'ai privilégié la qualité au lieu correctement l'optimiser, ce que je sais c'est que la mémoire concernant le reverbe ne se vide pas après avoir désactivé le reverbe, c'est une dépense inutile si vous n'utilisez le reverbe qu'un petit bout de temps sur une longue période.
-
 il y a aussi quelques tâches qui pourraient être mieux optimisé, ce n'est pas un logiciel professionnel et je continue d'apprendre, j'apprends de mes erreurs pour revenir mieux qu'avant, je n'ai pas pû faire les majs que j'espérais pouvoir faire j'ai eu quelques problèmes que j'ai du régler en urgence.
 
 
