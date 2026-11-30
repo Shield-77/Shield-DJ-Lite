@@ -9,6 +9,14 @@ Lecteur MP3 et OGG pour console 3DS, pensé pour les modèles Old 3DS. Il lit le
 
 **SHIELD DJ Lite possède les mêmes fonctionnalités audio que [SHIELD DJ Standard](https://github.com/Shield-77/Shield-DJ-standard-), avec une interface minimaliste qui réduit la charge graphique.**
 
+Salut c'est Shield, juste pour dire que je ne suis pas ingénieur du son, mais je m'entraîne via un logiciel que j'ai conçu avec codex qui tourne directement en HTLM, j'étudie comment faire des profils de reverbe ect, pour l'instant je ne sais en faire que 3, petite salle, studio et concert live.
+
+j'ai aussi remarqué que j'ai un problème de perfs concernant le reverbe, j'ai privilégié la qualité au lieu correctement l'optimiser, ce que je sais c'est que la mémoire concernant le reverbe ne se vide pas après avoir désactivé le reverbe, c'est une dépense inutile si vous n'utilisez le reverbe qu'un petit bout de temps sur une longue période.
+
+il y a aussi quelques tâches qui pourraient être mieux optimisé, ce n'est pas un logiciel professionnel et je continue d'apprendre, j'apprends de mes erreurs pour revenir mieux qu'avant, je n'ai pas pû faire les majs que j'espérais pouvoir faire j'ai eu quelques problèmes que j'ai du régler en urgence.
+
+
+
 
 La [release v1.7.6](https://github.com/Shield-77/Shield-DJ-Lite/releases/tag/v1.7.6) distribue [`ShieldDJLite.cia`](https://github.com/Shield-77/Shield-DJ-Lite/releases/download/v1.7.6/ShieldDJLite.cia). La v1.7.6 rétablit la fonction normale de HOME, déplace Audio Boost dans les options SELECT et améliore le guide et l’organisation des fichiers MP3/OGG. Le CIA v1.7.4 (Title ID `000400000A210100`, version interne **1123**) ajoutait une réverbération longue facultative et corrigeait l’affichage du temps lorsque le pitch change. Les anciennes notes sont dans [CHANGELOG.md](CHANGELOG.md).
 
